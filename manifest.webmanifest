@@ -5,21 +5,27 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F4F6F8",
+  "background_color": "#254D69",
   "theme_color": "#254D69",
   "lang": "pt-BR",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "cascudo-192-v5.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "cascudo-512-v5.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "cascudo-maskable-v5.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
